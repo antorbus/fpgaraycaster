@@ -1,0 +1,16 @@
+xor,R,01000
+nor,R,01001
+srl,R,01010
+slt,R,01011
+fmul,R,01100
+fdiv,R,01101
+fadd,R,01110
+fsub,R,01111
+fti,R,10000
+itf,R,10001
+beq,I,01100
+bge,I,01101
+ble,I,01110
+bgt,I,01111
+muli,I,01010
+divi,I,01011
